@@ -1,35 +1,49 @@
-# 정성령 · SeongRyeong Jeong
+### 🧑‍💻 Profile
+  - 정성령(@Ryeong-j)
+  - AI/ML, LLM·RAG, Azure 기반 MLOps에 관심이 있습니다.
 
-AI/ML 엔지니어 · 상명대학교 빅데이터융합전공, 휴먼AI공학 부전공
+### 👋 About
+  - Microsoft Azure 위에서 모델 학습부터 RAG 파이프라인 구축, 서비스 통합까지 해 온 AI/ML 엔지니어입니다.
 
-RAG 파이프라인, 모델 학습, 서비스 통합까지 직접 만들어 본 프로젝트를 모아 두었습니다.
+### 🧠 Studies
+  - Python, R, SQL, Kotlin
+  - PyTorch, scikit-learn, Hugging Face Transformers, YOLO
+  - LangChain, LangGraph, RAG, pgvector
+  - Azure Machine Learning, Azure OpenAI, MLflow
+  - Docker, FastAPI, Git
 
-## 프로젝트
+### ☁️ Microsoft Azure
+  - Azure ML GPU 클러스터(A100·T4)에서 학습 작업 운영 — 최소 노드 0·유휴 2분 자동 축소로 쓰지 않을 때 비용 0, 데이터 스냅샷 마운트, MLflow 실험 추적 (CAFA 6)
+  - Azure OpenAI 임베딩·GPT-4o와 PostgreSQL pgvector로 판례 검색 RAG 구축 (TIP)
+  - Azure Custom Vision·Azure ML로 알약 탐지·분류 모델 학습 (Pill-Buddy)
+  - Microsoft Certified: Azure AI Fundamentals (AI-900)
 
-| 프로젝트 | 무엇을 만들었나 | 맡은 일 | 성과 |
-|---|---|---|---|
-| [Jerk5](https://github.com/Ryeong-j/jerk5-weightlifting-ai-referee) | 3D 스켈레톤과 바벨 궤적으로 성공·실패를 판정하는 역도 AI 보조 심판 | 통합 추론 파이프라인, Streamlit 서비스, 좌표계 정합 | 상명대 캡스톤디자인 경진대회 **대상** |
-| [HJP 한정판](https://github.com/Ryeong-j/hjp-business-card-agent) | 명함 인식·검색·대화를 기기 안에서 처리하는 Android 앱 | 검색, 멀티턴 대화, 평가, 전체 통합 | Human AI Studio Festival 2026 **우수상** |
-| [TIP](https://github.com/Ryeong-j/tip-trademark-infringement-ai) | 상표권 침해를 자동으로 찾고 판례를 근거로 분석하는 AI | 판례 데이터 처리와 법률 RAG | MS AI School 8기 3차 프로젝트 **2등** |
-| [TA-ESM2](https://github.com/Ryeong-j/cafa6-taxonomy-aware-esm2) | 생물 계통 정보를 결합한 단백질 기능 예측 모델 | 모델 공동 설계, 학습 | Kaggle CAFA 6 **Silver Medal** (2,259팀 중 92위) |
-| [Data Creator Camp 2024](https://github.com/Ryeong-j/data-creator-camp-2024-ranker) | 패션 스타일 분류와 개인별 선호 예측 | ML 모델링, 최적화 | **우수상** (한국지능정보사회진흥원 원장상) |
+### 🔥 Works
+  - (주)씨지인사이드 AI개발부서 — NH농협은행과 금융 광고 심의 AI 개발 (현장실습·인턴) [2026.07 ~]
 
-## 논문
+### 📖 Education
+  - 상명대학교 빅데이터융합전공 · 휴먼AI공학 부전공 [2022.03 ~ 2027.02 졸업 예정]
+  - Microsoft AI School 8기 (K-Digital Training) [2025.09 ~ 2026.02]
 
-- **제1저자** · 사용자 리뷰 감성분석 기반 하이브리드 영화 추천 시스템 — 한국빅데이터학회지 제10권 제1호, 2025
-- **공저** · MediaPipe 기반 CrossFit Games 온라인 예선 영상 검증 자동화 모델 설계 및 적용 — 한국빅데이터학회지 제9권 제2호, 2024 (2025 전공 학술제 **우수상**)
+### 📌 Projects
+  - [Jerk5](https://github.com/Ryeong-j/jerk5-weightlifting-ai-referee) — 3D 자세·바벨 궤적 기반 역도 AI 심판
+  - [HJP 한정판](https://github.com/Ryeong-j/hjp-business-card-agent) — 기기 안에서 동작하는 AI 명함 관리 앱
+  - [TIP](https://github.com/Ryeong-j/tip-trademark-infringement-ai) — 판례 RAG 기반 상표권 침해 모니터링 AI
+  - [CAFA 6](https://github.com/Ryeong-j/cafa6-protein-function-prediction) — Kaggle 단백질 기능 예측
+  - [Data Creator Camp 2024](https://github.com/Ryeong-j/data-creator-camp-2024-ranker) — 패션 스타일 분류와 선호 예측
 
-## 그 밖의 수상
+### 🏆 Awards
+  - 2026 : NH오픈비즈니스데이 최우수 협업상 (NH농협은행)
+  - 2026 : Human AI Studio Festival 우수상
+  - 2026 : 상명대학교 캡스톤디자인 경진대회 대상
+  - 2026 : Kaggle CAFA 6 Protein Function Prediction 은메달 (92위 / 2,259팀)
+  - 2026.02 : Microsoft AI School 8기 3차 프로젝트 우수상 (2등)
+  - 2025.11 : Microsoft AI School 8기 1차 프로젝트 1등
+  - 2025 : 전공 학술제 우수상
+  - 2024.12 : Altair 동아리지원프로그램 최우수 동아리 (GRIT)
+  - 2024.11 : 데이터 크리에이터 캠프 우수상 (한국지능정보사회진흥원 원장상)
+  - 2024 : DID Services on Campus 비즈니스 모델 특허 공모전 장려상
 
-- 2026 NH오픈비즈니스데이 **최우수 협업상** — NH농협은행 준법감시부와 함께한 금융 광고 심의 AI (회사 프로젝트라 코드는 비공개)
-- MS AI School 8기 1차 프로젝트 **1등** — 시각장애인을 위한 알약 식별 서비스 Pill-Buddy
-- Altair 동아리지원프로그램 **최우수 동아리** — 빅데이터 연구 동아리 GRIT
-- 2024 DID Services on Campus 비즈니스 모델 특허 공모전 **장려상**
-
-## 기술
-
-- **AI/ML**: PyTorch, scikit-learn, Hugging Face Transformers, YOLO, MLflow
-- **LLM·RAG**: LangChain, LangGraph, pgvector, 임베딩 검색, 프롬프트 설계
-- **클라우드·개발**: Azure ML, Azure OpenAI, PostgreSQL, Docker, FastAPI, Git
-- **언어**: Python, R, SQL
-- **자격**: Microsoft Certified: Azure AI Fundamentals (AI-900)
+### 📄 Publications
+  - 사용자 리뷰 감성분석 기반 하이브리드 영화 추천 시스템 — 한국빅데이터학회지 제10권 제1호 (제1저자)
+  - MediaPipe 기반 CrossFit Games 온라인 예선 영상 검증 자동화 모델 설계 및 적용 — 한국빅데이터학회지 제9권 제2호 (공저)
