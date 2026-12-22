@@ -15,7 +15,6 @@
 ### ☁️ Microsoft Azure
   - Azure ML GPU 클러스터(A100·T4)에서 학습 작업 운영 — 최소 노드 0·유휴 2분 자동 축소로 쓰지 않을 때 비용 0, 데이터 스냅샷 마운트, MLflow 실험 추적 (CAFA 6)
   - Azure OpenAI 임베딩·GPT-4o와 PostgreSQL pgvector로 판례 검색 RAG 구축 (TIP)
-  - Azure Custom Vision·Azure ML로 알약 탐지·분류 모델 학습 (Pill-Buddy)
   - Microsoft Certified: Azure AI Fundamentals (AI-900)
 
 ### 🔥 Works
