@@ -15,6 +15,7 @@
 ### ☁️ Microsoft Azure
   - Azure ML GPU 클러스터(A100·T4)에서 학습 작업 운영 — 최소 노드 0·유휴 2분 자동 축소로 쓰지 않을 때 비용 0, 데이터 스냅샷 마운트, MLflow 실험 추적 (CAFA 6)
   - Azure OpenAI 임베딩·GPT-4o와 PostgreSQL pgvector로 판례 검색 RAG 구축 (TIP)
+  - Azure Custom Vision과 YOLO로 시각장애인용 알약 탐지·분류 모델 학습 (Pill-Buddy)
   - Microsoft Certified: Azure AI Fundamentals (AI-900)
 
 ### 🔥 Works
@@ -37,7 +38,7 @@
   - 2026 : 상명대학교 캡스톤디자인 경진대회 대상
   - 2026 : Kaggle CAFA 6 Protein Function Prediction 은메달 (92위 / 2,259팀)
   - 2026.02 : Microsoft AI School 8기 3차 프로젝트 우수상 (2등)
-  - 2025.11 : Microsoft AI School 8기 1차 프로젝트 1등
+  - 2025.11 : Microsoft AI School 8기 1차 프로젝트 1등 (Pill-Buddy · 시각장애인용 알약 식별 서비스)
   - 2025 : 전공 학술제 우수상
   - 2024.12 : Altair 동아리지원프로그램 최우수 동아리 (GRIT)
   - 2024.11 : 데이터 크리에이터 캠프 우수상 (한국지능정보사회진흥원 원장상)
